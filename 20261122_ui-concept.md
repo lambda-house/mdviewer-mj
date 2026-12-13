@@ -504,7 +504,7 @@ declare module '@lambda-house/workbench' {
 
 The reader and the journal are plugins too, so an app is simply the list of plugins it loads. Which plugins are enabled is stored through `WorkbenchHost.storage`, not under fixed `agent-mcr:` localStorage keys.
 
-As built (phases 4, 8 and 9): the API is generic, `contribute(point, item)` with the points declared by merging, as the events and slots are. The workbench's own points are `workbench:surface`, `workbench:view`, `workbench:pane-type`, `workbench:palette-provider`, `workbench:settings-tab`, `workbench:overlay` and `workbench:wrapper`; Agent MCR's `sdk.ts` keeps its typed `register*` over them (`registerTopTab` is a view of Sessions, `registerPaletteProvider` a provider). Commands are not a point (D5, §5.5), nor are status items (§5.6). The registry takes a `PluginStorage` and a namespace, so Agent MCR's `agent-mcr:` keys stay; there is no `WorkbenchHost` (§5.8).
+As built (phases 4, 8 and 9): the API is generic, `contribute(point, item)` with the points declared by merging, as the events and slots are. The workbench's own points are `workbench:surface`, `workbench:view`, `workbench:pane-type`, `workbench:palette-provider`, `workbench:settings-tab`, `workbench:overlay`, `workbench:window-tool` (a button at the end of the top bar, after the palette and before Settings, by `order`) and `workbench:wrapper`; Agent MCR's `sdk.ts` keeps its typed `register*` over them (`registerTopTab` is a view of Sessions, `registerPaletteProvider` a provider). Commands are not a point (D5, §5.5), nor are status items (§5.6). The registry takes a `PluginStorage` and a namespace, so Agent MCR's `agent-mcr:` keys stay; there is no `WorkbenchHost` (§5.8).
 
 ### 5.8 Workbench host
 
