@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- The workbench has a `workbench:window-tool` point: a plugin can put a button at the end of the top bar, after the palette and before Settings.
 - Added a shared Documents / Sessions switch, compact session rows and activity, collapsible directory and time filters, and a corner statistics summary.
 - Added **Active in the last** alongside **No activity for**.
 - Markdown memories open in separate reader windows, reusing an existing window for the same file and preserving the main workspace.
